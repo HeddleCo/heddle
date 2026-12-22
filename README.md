@@ -6,6 +6,8 @@ This repository is the previous Heddle CLI. To install the current Heddle CLI, r
 curl -fsSL https://heddle.sh/install.sh | sh
 ```
 
+If you use `git clean` in a project with Heddle, add `-e .heddle`. Without it, Git can delete `.heddle`, where Heddle keeps everything you've captured.
+
 Everything below describes the previous CLI.
 
 [![Crates.io](https://img.shields.io/crates/v/heddle-cli.svg)](https://crates.io/crates/heddle-cli)
