@@ -6,6 +6,8 @@ This repository is the previous Heddle CLI. To install the current Heddle CLI, r
 curl -fsSL https://heddle.sh/install.sh | sh
 ```
 
+Everything below describes the previous CLI.
+
 [![Crates.io](https://img.shields.io/crates/v/heddle-cli.svg)](https://crates.io/crates/heddle-cli)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-2024%20edition-orange.svg)](https://www.rust-lang.org)
