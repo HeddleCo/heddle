@@ -1,5 +1,11 @@
 # Heddle
 
+This repository is the previous Heddle CLI. To install the current Heddle CLI, run the following command.
+
+```sh
+curl -fsSL https://heddle.sh/install.sh | sh
+```
+
 [![Crates.io](https://img.shields.io/crates/v/heddle-cli.svg)](https://crates.io/crates/heddle-cli)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-2024%20edition-orange.svg)](https://www.rust-lang.org)
@@ -13,6 +19,8 @@ Heddle is the everyday version control for humans and agents. It runs in your ex
 - operation-agnostic recovery (`heddle continue` / `heddle abort`) without per-command lifecycle flags
 - separate coordination surfaces for writer leases (`heddle agent`) and acting-worker context (`heddle agent presence`)
 - explicit maintenance and interoperability namespaces (`heddle maintenance`, `heddle bridge git`)
+
+To install and try the previous Heddle CLI, run the following commands.
 
 ```bash
 cargo install heddle-cli
@@ -68,7 +76,7 @@ Heddle's CLI follows five operating principles — verification, disposability, 
 
 The current compatibility promise and surfaces that remain unstable until 1.0 live in [docs/STABILITY.md](docs/STABILITY.md).
 
-## Installation
+## Installing the previous Heddle CLI
 
 ### From crates.io
 
