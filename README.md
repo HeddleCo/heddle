@@ -2,7 +2,7 @@
 
 Heddle is version control for people and agents. Each task gets its own thread in its own directory.
 
-This repository holds the previous Heddle CLI’s source and its [guide](README-previous-cli.md).
+This repository holds the previous Heddle CLI's source and its [guide](README-previous-cli.md).
 
 ## Install the CLI
 
@@ -16,7 +16,7 @@ Try Heddle in an existing Git checkout or an empty directory without an account.
 
 ```sh
 heddle init                            # Start a workspace
-heddle work --human "add a greeting"    # Start a task on its own thread
+heddle work --human "add a greeting"   # Start a task on its own thread
 ```
 
 Run the `cd` command that Heddle prints to enter the thread's workspace.
@@ -24,8 +24,8 @@ Run the `cd` command that Heddle prints to enter the thread's workspace.
 ```sh
 echo hello > a.txt                     # Make a change
 heddle status                          # See what changed
-heddle capture -m "add greeting"        # Record the change
-heddle land --no-push                   # Merge the thread into its target locally
+heddle capture -m "add greeting"       # Record the change
+heddle land --no-push                  # Merge the thread into its target locally
 ```
 
 See [the docs](https://heddle.sh/docs) for sharing your work and signing up with an invite code.
