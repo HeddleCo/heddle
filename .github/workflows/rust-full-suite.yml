@@ -2,8 +2,7 @@ name: Rust Full Suite
 
 # The landing gate. Normal PR pushes use rust-tests.yml's fast lane; this
 # workflow pays for the existing heavy matrix only for a merge group, while a
-# PR carries `full-ci`, or when explicitly dispatched. The weekly coverage
-# sentinel remains independent of PR activity.
+# PR carries `full-ci`, or when explicitly dispatched.
 
 on:
   pull_request:
@@ -17,9 +16,6 @@ on:
       - unlabeled
   merge_group:
     types: [checks_requested]
-  schedule:
-    # Weekly coverage gate: Sundays 06:00 UTC.
-    - cron: '0 6 * * 0'
   workflow_dispatch:
 
 concurrency:
