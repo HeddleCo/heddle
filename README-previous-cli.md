@@ -1,5 +1,7 @@
 # Heddle
 
+This is the previous Heddle CLI. It's no longer maintained and doesn't get security fixes. Please install the current Heddle from https://heddle.sh.
+
 This guide covers the previous Heddle CLI, version 0.31.3.
 
 [![Crates.io](https://img.shields.io/crates/v/heddle-cli.svg)](https://crates.io/crates/heddle-cli)
